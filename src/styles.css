@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Gardênia Darc – Paleta Escura ── */
+
+  /* Fundos */
+  --color-surface-base: #121212;
+  --color-surface-elevated: #1e1e1e;
+  --color-surface-overlay: #2a2a2a;
+
+  /* Destaque – Ouro */
+  --color-gold: #d4af37;
+  --color-gold-light: #e8cc6a;
+  --color-gold-dark: #a88b28;
+
+  /* Texto */
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #a0a0a0;
+  --color-text-muted: #5a5a5a;
+
+  /* Bordas */
+  --color-border: #2e2e2e;
+  --color-border-accent: #d4af37;
+
+  /* Fontes */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+}
+
+/* Estilos base globais */
+body {
+  background-color: var(--color-surface-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+

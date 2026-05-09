@@ -1,0 +1,18 @@
+src/app/
+├── core/                        # Singleton services, interceptors, guards
+│   ├── auth/                    # Lógica de login e tokens
+│   ├── interceptors/            # Injeção de token JWT nas requisições
+│   └── guards/                  # Proteção de rotas
+│
+├── shared/                      # Componentes reutilizáveis e UI (Design System Dark)
+│   ├── components/              # Botões, inputs, cards de produto
+│   ├── pipes/                   # Formatação de moeda (BRL), datas
+│   └── utils/                   # Funções de apoio
+│
+├── features/                    # Módulos de negócio (Lazy loaded)
+│   ├── catalog/                 # Vitrine e listagem
+│   ├── product-detail/          # Visualização da joia
+│   ├── cart/                    # Gerenciamento da sacola
+│   └── checkout/                # Fluxo de reserva
+│
+└── app.routes.ts                # Definição de rotas principais
